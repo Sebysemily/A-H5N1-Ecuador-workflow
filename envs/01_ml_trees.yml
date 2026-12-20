@@ -1,0 +1,17 @@
+name: h5n1_ml_per_segment
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - pandas
+  - biopython
+  - nextclade=3.21.2
+  - raxml-ng=2.0.2
+  - iqtree=3.1.2
+  - matplotlib
+  - genoflu
+  - augur=33.4.1
+  - openpyxl
+  - flumut
+

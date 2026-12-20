@@ -1,0 +1,8 @@
+name: augur
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - augur=33.4.1
+  - pandas

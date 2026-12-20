@@ -1,0 +1,9 @@
+name: 03_beast
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - pyyaml
+  - openjdk
+  - beast=10.5.0
